@@ -1,0 +1,824 @@
+player,ball_name,method
+Aaron Finch,AJ Finch,initial + surname
+Aarya Desai,,no match
+Abdul Samad,Abdul Samad,exact
+Abhijeet Tomar,A Tomar,initial + surname
+Abhilash Shetty,,no match
+Abhimanyu Easwaran,,no match
+Abhimanyu Mithun,A Mithun,initial + surname
+Abhimanyusingh Rajput,,no match
+Abhinav Manohar,A Manohar,initial + surname
+Abhinav Sadarangani,,no match
+Abhishek Nayar,AM Nayar,initial + surname
+Abhishek Sharma,Abhishek Sharma,exact
+Abid Mushtaq,,no match
+Abishek Porel,Abishek Porel,exact
+Abu Nechim Ahmed,AN Ahmed,initial + surname
+Adam Milne,AF Milne,initial + surname
+Adam Zampa,A Zampa,initial + surname
+Adil Rashid,AU Rashid,initial + surname
+Aditya Garhwal,,no match
+Aditya Tare,AP Tare,initial + surname
+Agnivesh Ayachi,,no match
+Aiden Blizzard,AC Blizzard,initial + surname
+Aiden Markram,AK Markram,initial + surname
+Ajantha Mendis,,no match
+Ajay Mandal,,no match
+Ajinkya Rahane,AM Rahane,initial + surname
+Akash Deep,Akash Deep,exact
+Akash Madhwal,Akash Madhwal,exact
+Akash Sengupta,,no match
+Akash Singh,Akash Singh,exact
+Akash Vashisht,,no match
+Akeal Hosein,AJ Hosein,initial + surname
+Akhil Arvind Herwadkar,,no match
+Akhin Sathar,,no match
+Akila Dananjaya,A Dananjaya,initial + surname
+Akila Dhananjaya,,no match
+Akshar Rajesh Patel,AR Patel,initial + surname
+Akshat Raghuwanshi,,no match
+Akshay Karnewar,,no match
+Akshay Wakhare,,no match
+Akshdeep Nath,AD Nath,initial + surname
+Albie Morkel,JA Morkel,manual
+Alex Carey,AT Carey,initial + surname
+Alex Hales,AD Hales,initial + surname
+Alick Athanaze,,no match
+Allah Ghazanfar,,no match
+Alzarri Joseph,AS Joseph,initial + surname
+Aman Khan,,no match
+Amandeep Khare,,no match
+Ambati Rayudu,AT Rayudu,initial + surname
+Amit Mishra,A Mishra,initial + surname
+Amit Paunikar,AG Paunikar,initial + surname
+Andre Russell,AD Russell,initial + surname
+Andrew Tye,AJ Tye,initial + surname
+Aneeshwar Gautam,,no match
+Angelo Mathews,AD Mathews,initial + surname
+Angkrish Raghuvanshi,A Raghuvanshi,initial + surname
+Aniket Choudhary,A Choudhary,initial + surname
+Aniketh Reddy,A Ashish Reddy,initial + surname
+Anirudha Ashok Joshi,,no match
+Ankeet Bawane,,no match
+Ankit Kumar,,no match
+Ankit Nagendra Sharma,,no match
+Ankit Sharma,Ankit Sharma,exact
+Ankit Singh Rajpoot,AS Rajpoot,initial + surname
+Ankush Bains,,no match
+Anmol Malhotra,,no match
+Anmolpreet Singh,Anmolpreet Singh,exact
+Anrich Nortje,A Nortje,initial + surname
+Ansh Gosai,,no match
+Ansh Patel,,no match
+Anshul Kamboj,A Kamboj,initial + surname
+Anuj Rawat,Anuj Rawat,exact
+Anukul Roy,AS Roy,initial + surname
+Anunay Singh,,no match
+Anureet Singh,Anureet Singh,exact
+Apoorv Vijay Wankhade,,no match
+Aradhya Shukla,,no match
+Arjun Tendulkar,Arjun Tendulkar,exact
+Armaan Jaffer,,no match
+Arpit Guleria,,no match
+Arshdeep Singh,Arshdeep Singh,exact
+Arshin Kulkarni,AA Kulkarni,initial + surname
+Aryaman Vikram Birla,,no match
+Aryan Juyal,,no match
+Asela Gunarathna,,no match
+Ashish Nehra,A Nehra,initial + surname
+Ashish Reddy,A Ashish Reddy,initial + surname
+Ashok Dinda,AB Dinda,initial + surname
+Ashok Sharma,,no match
+Ashton Agar,,no match
+Ashton Turner,AJ Turner,initial + surname
+Ashutosh Sharma,Ashutosh Sharma,exact
+Ashwani Kumar,,no match
+Ashwin Das,,no match
+Ashwin Hebbar,,no match
+Asif K M,,no match
+Atal Rai,,no match
+Atharva Ankolekar,,no match
+Atharva Taide,Atharva Taide,exact
+Atit Sheth,,no match
+Avanish Rao Aravelly,,no match
+Avesh Khan,Avesh Khan,exact
+Avneesh Sudha,,no match
+Axar Patel,AR Patel,initial + surname
+Axar Rajesh Patel,AR Patel,initial + surname
+Ayush Badoni,A Badoni,initial + surname
+Azim Kazi,AA Kazi,initial + surname
+Azmatullah Omarzai,Azmatullah Omarzai,exact
+B. Sai Sudharsan,B Sai Sudharsan,exact
+B. Surya,,no match
+B.R. Sharath,BR Sharath,initial + surname
+Baba Aparajith,,no match
+Baba Indrajith,B Indrajith,initial + surname
+Baltej Dhanda,,no match
+Bandaru Ayyappa,,no match
+Barinder Singh Saran,,no match
+Barinder Singh Sran,BB Sran,initial + surname
+Barinder Sran,BB Sran,initial + surname
+Basil Thampi,Basil Thampi,exact
+Basit Bashir,,no match
+Ben Cutting,BCJ Cutting,initial + surname
+Ben Duckett,,no match
+Ben Dunk,BR Dunk,initial + surname
+Ben Dwarshuis,,no match
+Ben Hilfenhaus,BW Hilfenhaus,initial + surname
+Ben Laughlin,B Laughlin,initial + surname
+Benjamin Stokes,BA Stokes,initial + surname
+Benny Howell,,no match
+Beuran Hendricks,BE Hendricks,initial + surname
+Bhagmender Lather,,no match
+Bhanuka Rajapaksa,,no match
+Bhupen Lalwani,,no match
+Bhuvneshwar Kumar,B Kumar,initial + surname
+Bhuwan Rohilla,,no match
+Billy Stanlake,B Stanlake,initial + surname
+Bipin Saurabh,,no match
+Bipul Sharma,Bipul Sharma,exact
+Blessing Muzarabani,,no match
+Brad Hodge,BJ Hodge,initial + surname
+Brad Hogg,GB Hogg,manual
+Brandon King,,no match
+Brendan Taylor,,no match
+Brendon McCullum,BB McCullum,initial + surname
+Brydon Carse,,no match
+C Hari Nishaanth,,no match
+C.Hari Nishaanth,,no match
+C.M. Gautam,CM Gautam,initial + surname
+Cameron Delport,,no match
+Cameron Green,,no match
+Carlos Brathwaite,CR Brathwaite,initial + surname
+Chaitanya Bishnoi,,no match
+Chama Milind,,no match
+Chamika Karunaratne,,no match
+Charith Asalanka,,no match
+Chetan Sakariya,C Sakariya,initial + surname
+Cheteshwar Pujara,CA Pujara,initial + surname
+Chintal Gandhi,,no match
+Chirag Gandhi,,no match
+Chirag Suri,,no match
+Chris Green,,no match
+Chris Jordan,CJ Jordan,initial + surname
+Chris Lynn,CA Lynn,initial + surname
+Chris Woakes,CR Woakes,initial + surname
+Chris Wood,,no match
+Christopher Barnwell,,no match
+Christopher Gayle,CH Gayle,initial + surname
+Christopher Morris,CH Morris,initial + surname
+Clinton McKay,CJ McKay,initial + surname
+Colin De Grandhomme,C de Grandhomme,initial + surname
+Colin Ingram,CA Ingram,initial + surname
+Colin Munro,C Munro,initial + surname
+Corbin Bosch,,no match
+Corey Anderson,CJ Anderson,initial + surname
+Dale Steyn,DW Steyn,initial + surname
+Dan Christian,DT Christian,initial + surname
+Daniel Christian,DT Christian,initial + surname
+Daniel Sams,DR Sams,initial + surname
+Darcy Short,DJM Short,initial + surname
+Darren Bravo,DM Bravo,manual
+Darren Sammy,DJG Sammy,initial + surname
+Darshan Misal,,no match
+Darshan Nalkande,DG Nalkande,initial + surname
+Daryl Mitchell,DJ Mitchell,initial + surname
+Dasun Shanaka,,no match
+David Miller,DA Miller,initial + surname
+David Warner,DA Warner,initial + surname
+David Wiese,D Wiese,initial + surname
+David Willey,DJ Willey,initial + surname
+Dawid Malan,DJ Malan,initial + surname
+Debabrata Das,DB Das,initial + surname
+Deepak Chahar,DL Chahar,initial + surname
+Deepak Hooda,DJ Hooda,initial + surname
+Deepak Punia,,no match
+Dev Lakra,,no match
+Devang Karamta,,no match
+Devdutt Padikkal,D Padikkal,initial + surname
+Devendra Singh Bora,,no match
+Devon Conway,DP Conway,initial + surname
+Dewald Brevis,D Brevis,initial + surname
+Dhawal Kulkarni,DS Kulkarni,initial + surname
+Dhruv Jurel,Dhruv Jurel,exact
+Dhruv Shorey,DR Shorey,initial + surname
+Digvesh Singh,,no match
+Digvijay Deshmukh,,no match
+Dilshan Madushanka,,no match
+Dinesh Bana,,no match
+Dinesh Karthik,KD Karthik,manual
+Dinesh Salunkhe,D Salunkhe,initial + surname
+Dirk Nannes,DP Nannes,initial + surname
+Dishant Yagnik,DH Yagnik,initial + surname
+Divesh Sharma,,no match
+Divij Mehra,,no match
+Dominic Drakes,,no match
+Domnic Joseph Muthuswamy,,no match
+Donovan Ferreira,D Ferreira,initial + surname
+Duan Jansen,D Jansen,initial + surname
+Dushmanta Chameera,PVD Chameera,manual
+Dushmantha Chameera,PVD Chameera,manual
+Dwaine Pretorius,D Pretorius,initial + surname
+Dwayne Bravo,DJ Bravo,manual
+Dwayne Smith,DR Smith,initial + surname
+Ekant Sen,,no match
+Eklavya Dwivedi,ER Dwivedi,initial + surname
+Eoin Morgan,EJG Morgan,initial + surname
+Evin Lewis,E Lewis,initial + surname
+Fabian Allen,FA Allen,initial + surname
+Faf Du Plessis,F du Plessis,initial + surname
+Faf du Plessis,F du Plessis,initial + surname
+Fareed Ahmad,,no match
+Farhaan Behardien,F Behardien,initial + surname
+Fazalhaq Farooqi,Fazalhaq Farooqi,exact
+Fidel Edwards,FH Edwards,initial + surname
+Finn Allen,FA Allen,initial + surname
+G. Ajitesh,,no match
+Ganesh Chaudhary,,no match
+Gautam Gambhir,G Gambhir,initial + surname
+George Bailey,GJ Bailey,initial + surname
+George Garton,GHS Garton,initial + surname
+George Linde,,no match
+George Scrimshaw,,no match
+Gerald Coetzee,G Coetzee,initial + surname
+Glenn Maxwell,GJ Maxwell,initial + surname
+Glenn Phillips,GD Phillips,initial + surname
+Gourav Choudhary,,no match
+Gourav Yadav,,no match
+Gurinder Sandhu,GS Sandhu,initial + surname
+Gurjapneet Singh,,no match
+Gurkeerat Singh Mann,,no match
+Gurnoor Singh Brar,Gurnoor Brar,initial + surname
+Gus Atkinson,,no match
+HS Sharath,,no match
+Hanuma Vihari,GH Vihari,manual
+Harbhajan Singh,Harbhajan Singh,exact
+Hardik Pandya,HH Pandya,initial + surname
+Hardus Viljoen,,no match
+Harpreet Bhatia,,no match
+Harpreet Brar,Harpreet Brar,exact
+Harry Brook,HC Brook,initial + surname
+Harry Gurney,HF Gurney,initial + surname
+Harsh Dubey,,no match
+Harshal Patel,HV Patel,initial + surname
+Harshit Rana,Harshit Rana,exact
+Harvik Desai,,no match
+Heinrich Klaasen,H Klaasen,initial + surname
+Himanshu Sharma,H Sharma,initial + surname
+Himmat Singh,,no match
+Hrithik Shokeen,HR Shokeen,initial + surname
+Ibrahim Zadran,,no match
+Imran Tahir,Imran Tahir,exact
+Iqbal Abdullah,,no match
+Irfan Pathan,IK Pathan,initial + surname
+Ish Sodhi,IS Sodhi,initial + surname
+Ishan Kishan,Ishan Kishan,exact
+Ishan Porel,IC Porel,initial + surname
+Ishank Jaggi,IR Jaggi,initial + surname
+Ishant Sharma,I Sharma,initial + surname
+Ishwar Chandra Pandey,IC Pandey,initial + surname
+Isuru Udana,I Udana,initial + surname
+Izharulhuq Naveed,,no match
+J Suchith,J Suchith,exact
+Jacob Oram,JDP Oram,initial + surname
+Jacques Kallis,JH Kallis,initial + surname
+Jagadeesha Suchith,J Suchith,initial + surname
+Jake Fraser-Mcgurk,J Fraser-McGurk,initial + surname
+Jalaj Saxena,Jalaj S Saxena,initial + surname
+James Faulkner,JP Faulkner,initial + surname
+James Neesham,JDS Neesham,initial + surname
+James Vince,,no match
+Jamie Overton,,no match
+Jaskaran Singh,Jaskaran Singh,exact
+Jasmer Dhankhar,,no match
+Jason Behrendorff,JP Behrendorff,initial + surname
+Jason Holder,JO Holder,initial + surname
+Jason Roy,JJ Roy,initial + surname
+Jasprit Bumrah,JJ Bumrah,initial + surname
+Jass Inder Baidwan,,no match
+Jatin Saxena,,no match
+Javon Searless,,no match
+Jayant Yadav,J Yadav,initial + surname
+Jaydev Shah,,no match
+Jaydev Unadkat,JD Unadkat,initial + surname
+Jean-Paul Duminy,JP Duminy,initial + surname
+Jeevan Mendis,,no match
+Jesse Ryder,JD Ryder,initial + surname
+Jhathavedh Subramanyan,,no match
+Jhye Richardson,JA Richardson,initial + surname
+Jitender Pal,,no match
+Jitesh Sharma,JM Sharma,manual
+Joe Denly,JL Denly,initial + surname
+Joel Paris,,no match
+Jofra Archer,JC Archer,initial + surname
+Johan Botha,J Botha,initial + surname
+John Hastings,JW Hastings,initial + surname
+Johnson Charles,,no match
+Jonny Bairstow,JM Bairstow,initial + surname
+Jos Buttler,JC Buttler,initial + surname
+Josh Hazlewood,JR Hazlewood,initial + surname
+Josh Inglis,,no match
+Joshua Little,J Little,initial + surname
+Joshua Philippe,JR Philippe,initial + surname
+Juan Theron,J Theron,initial + surname
+K.Bhagath Varma,,no match
+K.C Cariappa,KC Cariappa,initial + surname
+K.C. Cariappa,KC Cariappa,initial + surname
+K.K. Jiyaz,,no match
+K.L. Shrijith,,no match
+K.M Asif,KM Asif,initial + surname
+K.M. Asif,KM Asif,initial + surname
+K.S. Bharat,KS Bharat,initial + surname
+KL Rahul,KL Rahul,exact
+Kagiso Rabada,K Rabada,initial + surname
+Kamlesh Nagarkoti,KL Nagarkoti,initial + surname
+Kane Richardson,KW Richardson,initial + surname
+Kane Williamson,KS Williamson,initial + surname
+Kanishk Seth,,no match
+Karan Sharma,KV Sharma,manual
+Karanveer Singh,Karanveer Singh,exact
+Karn Sharma,KV Sharma,manual
+Kartik Tyagi,Kartik Tyagi,exact
+Karun Nair,KK Nair,initial + surname
+Kaushik Maity,,no match
+Kedar Jadhav,KM Jadhav,initial + surname
+Keemo Paul,KMA Paul,initial + surname
+Keshav Maharaj,KA Maharaj,initial + surname
+Kevin Pietersen,KP Pietersen,initial + surname
+Kevon Cooper,KK Cooper,initial + surname
+Khaleel Ahmed,KK Ahmed,initial + surname
+Kieron Pollard,KA Pollard,initial + surname
+Kishore Pramod Kamath,,no match
+Kona Srikar Bharat,KS Bharat,initial + surname
+Krishnappa Gowtham,K Gowtham,initial + surname
+Krismar Santokie,K Santokie,initial + surname
+Krunal Pandya,KH Pandya,initial + surname
+Kshitiz Sharma,,no match
+Kuldeep Sen,KR Sen,initial + surname
+Kuldeep Yadav,Kuldeep Yadav,exact
+Kuldip Yadav,,no match
+Kulwant Khejroliya,K Khejroliya,initial + surname
+Kumar Kartikeya,K Kartikeya,initial + surname
+Kumar Kushagra,Kumar Kushagra,exact
+Kunal Rathore,,no match
+Kusal Janith Perera,MDKJ Perera,manual
+Kusal Mendis,,no match
+Kwena Maphaka,KT Maphaka,initial + surname
+Kyle Abbott,KJ Abbott,initial + surname
+Kyle Jamieson,KA Jamieson,initial + surname
+Kyle Mayers,KR Mayers,initial + surname
+L.R. Chethan,,no match
+Lahiru Kumara,,no match
+Lakshmipathy Balaji,L Balaji,initial + surname
+Lalit Yadav,Lalit Yadav,exact
+Lance Morris,,no match
+Lasith Malinga,SL Malinga,manual
+Laxmi Ratan Shukla,LR Shukla,initial + surname
+Liam Livingstone,LS Livingstone,initial + surname
+Lizaad Williams,LB Williams,initial + surname
+Lockie Ferguson,LH Ferguson,initial + surname
+Luke Pomersbach,LA Pomersbach,initial + surname
+Luke Wood,L Wood,initial + surname
+Lukman Hussain Meriwala,LI Meriwala,initial + surname
+Lungi Ngidi,L Ngidi,initial + surname
+Lungisani Ngidi,L Ngidi,initial + surname
+Luvnith Sisodia,,no match
+M Siddharth,M Siddharth,exact
+M. Ashwin,M Ashwin,exact
+M. Harisankar Reddy,,no match
+M. Siddharth,M Siddharth,exact
+MS Dhoni,MS Dhoni,exact
+Maheesh Theekshana,M Theekshana,initial + surname
+Mahesh Pithiya,,no match
+Mahipal Lomror,MK Lomror,initial + surname
+Manan Ajay Sharma,,no match
+Manan Vohra,M Vohra,initial + surname
+Manav Suthar,MJ Suthar,initial + surname
+Mandeep Hardev Singh,Mandeep Singh,initial + surname
+Mandeep Singh,Mandeep Singh,exact
+Mani Sankar Mura Singh,Mandeep Singh,initial + surname
+Manish Pandey,MK Pandey,initial + surname
+Manish Reddy,,no match
+Manit Singh,Mandeep Singh,initial + surname
+Manjot Kalra,,no match
+Manoj Bhandage,,no match
+Manoj Tiwary,MK Tiwary,initial + surname
+Manpreet Gony,MS Gony,initial + surname
+Manprit Juneja,MC Juneja,initial + surname
+Manvanth Kumar,,no match
+Manvinder Bisla,MS Bisla,initial + surname
+Manzoor Dar,,no match
+Marchant De Lange,M de Lange,initial + surname
+Marco Jansen,M Jansen,initial + surname
+Marcus Stoinis,MP Stoinis,initial + surname
+Mark Chapman,,no match
+Mark Wood,MA Wood,initial + surname
+Martin Guptill,MJ Guptill,initial + surname
+Matheesha Pathirana,M Pathirana,initial + surname
+Matt Henry,MJ Henry,initial + surname
+Matthew Forde,,no match
+Matthew Short,MW Short,initial + surname
+Matthew Wade,MS Wade,initial + surname
+Mayank Agarwal,MA Agarwal,initial + surname
+Mayank Dagar,Mayank Dagar,exact
+Mayank Markande,M Markande,initial + surname
+Mayank Yadav,MP Yadav,initial + surname
+Md Shoriful Islam,,no match
+Michael Bracewell,MG Bracewell,initial + surname
+Michael Clarke,MJ Clarke,initial + surname
+Michael Hussey,MEK Hussey,initial + surname
+Midhun S,,no match
+Milind Kumar,,no match
+Milind Tandon,,no match
+Mitchell Johnson,MG Johnson,initial + surname
+Mitchell Marsh,MR Marsh,initial + surname
+Mitchell McClenaghan,MJ McClenaghan,initial + surname
+Mitchell Santner,MJ Santner,initial + surname
+Mitchell Starc,MA Starc,initial + surname
+Mithun Manhas,M Manhas,initial + surname
+Moeen Ali,MM Ali,initial + surname
+Mohammad Kaif,M Kaif,initial + surname
+Mohammad Nabi,Mohammad Nabi,exact
+Mohammad Shami,Mohammed Shami,initial + surname
+Mohammad Waqar Salamkheil,,no match
+Mohammed Azharudeen,,no match
+Mohammed Kaif,M Kaif,initial + surname
+Mohammed Shami,Mohammed Shami,exact
+Mohammed Siraj,Mohammed Siraj,exact
+Mohd Arslan Khan,,no match
+Mohd. Arshad Khan,Arshad Khan,manual
+Mohit Ahlawat,,no match
+Mohit Avasthi,,no match
+Mohit Rathee,Mohit Rathee,exact
+Mohit Redkar,,no match
+Mohit Sharma,MM Sharma,initial + surname
+Mohsin Khan,Mohsin Khan,exact
+Moises Henriques,MC Henriques,initial + surname
+Money Grewal,,no match
+Monish Reddy,,no match
+Monu Singh,,no match
+Morne Morkel,M Morkel,initial + surname
+Mrinmoy Dutta,,no match
+Mujeeb Rahman,Mujeeb Ur Rahman,manual
+Mujeeb Zadran,Mujeeb Ur Rahman,manual
+Mujtaba Yousuf,,no match
+Mukesh Choudhary,Mukesh Choudhary,exact
+Mukesh Kumar,Mukesh Kumar,exact
+Mukhtar Hussain,,no match
+Munaf Patel,MM Patel,initial + surname
+Murali Kartik,M Kartik,initial + surname
+Murali Vijay,M Vijay,initial + surname
+Murgan Ashwin,M Ashwin,initial + surname
+Murugan Abhishek,,no match
+Murugan Ashwin,M Ashwin,initial + surname
+Musheer Khan,,no match
+Mustafizur Rahman,Mustafizur Rahman,exact
+Mustaq Beg,,no match
+Muttiah Muralitharan,M Muralitharan,initial + surname
+N Jagadeesan,N Jagadeesan,exact
+N. Jagadeesan,N Jagadeesan,exact
+N. Tilak Varma,Tilak Varma,manual
+Najibullah Zadran,,no match
+Naman Dhir,Naman Dhir,exact
+Naman Ojha,NV Ojha,initial + surname
+Nandre Burger,N Burger,initial + surname
+Nasir Lone,,no match
+Nathan Coulter-Nile,NM Coulter-Nile,initial + surname
+Nathan Ellis,NT Ellis,initial + surname
+Nathan McCullum,NL McCullum,initial + surname
+Nathu Singh,NB Singh,initial + surname
+Naushad Shaikh,,no match
+Navdeep Saini,Navdeep Saini,exact
+Naveen-ul-Haq,Naveen-ul-Haq,exact
+Nehal Wadhera,N Wadhera,initial + surname
+Nic Maddinson,NJ Maddinson,initial + surname
+Nicholas Pooran,N Pooran,initial + surname
+Nicolas Pooran,N Pooran,initial + surname
+Nidheesh M D Dinesan,,no match
+Nihal Ullal,,no match
+Nikhil Gangta,,no match
+Nikhil Naik,NS Naik,initial + surname
+Nikhil Shankar Naik,NS Naik,initial + surname
+Ninad Rathva,,no match
+Nishant Sindhu,,no match
+Nitin Verma,,no match
+Nitish Kumar Reddy,Nithish Kumar Reddy,initial + surname
+Nitish Rana,N Rana,initial + surname
+Noor Ahmad,Noor Ahmad,exact
+Nuwan Thushara,N Thushara,initial + surname
+Obed Mccoy,OC McCoy,initial + surname
+Odean Smith,OF Smith,initial + surname
+Ollie Robinson,,no match
+Olly Stone,,no match
+Oshane Thomas,O Thomas,initial + surname
+Ottneil Baartman,,no match
+P.A. Abdul,,no match
+Pankaj Jaswal,,no match
+Pankaj Singh,Pankaj Singh,exact
+Pankaj Yadav,,no match
+Paras Dogra,P Dogra,initial + surname
+Pardeep Sahu,P Sahu,initial + surname
+Parthiv Patel,PA Patel,initial + surname
+Parveez Rasool,Parvez Rasool,initial + surname
+Parvinder Awana,P Awana,initial + surname
+Pat Cummins,PJ Cummins,initial + surname
+Paul Van Meekeren,,no match
+Pavan Deshpande,,no match
+Pawan Negi,P Negi,initial + surname
+Pawan Suyal,P Suyal,initial + surname
+Peter Handscomb,PSP Handscomb,initial + surname
+Philip Hughes,,no match
+Philip Salt,PD Salt,initial + surname
+Piyush Chawla,PP Chawla,initial + surname
+Prabhsimran Singh,,no match
+Pradeep Sangwan,PJ Sangwan,initial + surname
+Pradosh Paul,,no match
+Pragyan Ojha,PP Ojha,initial + surname
+Prasad Pawar,,no match
+Prasanth Padmanabhan,,no match
+Prasanth Parameswaran,P Parameswaran,initial + surname
+Prashant Chopra,P Chopra,initial + surname
+Prashant Solanki,PH Solanki,initial + surname
+Prasidh Krishna,M Prasidh Krishna,manual
+Pratham Singh,,no match
+Pratyush Singh,,no match
+Praveen Dubey,P Dubey,initial + surname
+Praveen Kumar,P Kumar,manual
+Pravin Dubey,P Dubey,initial + surname
+Pravin Tambe,PV Tambe,initial + surname
+Prayas Ray Barman,P Ray Barman,initial + surname
+Prenelan Subrayen,,no match
+Prerak Mankad,PN Mankad,initial + surname
+Prerit Dutta,,no match
+Prince Balwant Rai Singh,,no match
+Prince Choudhary,,no match
+Prithvi Raj Yarra,,no match
+Prithvi Shaw,PP Shaw,initial + surname
+Priyam Garg,PK Garg,initial + surname
+Priyank Panchal,,no match
+Priyansh Arya,,no match
+Pukhraj Mann,,no match
+Pulkit Narang,,no match
+Qais Ahamad,,no match
+Quinton De Kock,Q de Kock,initial + surname
+Quinton de Kock,Q de Kock,initial + surname
+R Samarth,,no match
+R. Ashwin,R Ashwin,exact
+R. Sai Kishore,R Sai Kishore,exact
+R. Sanjay Yadav,R Sanjay Yadav,exact
+Rachin Ravindra,R Ravindra,initial + surname
+Raghav Goyal,R Goyal,initial + surname
+Rahmanullah Gurbaz,Rahmanullah Gurbaz,exact
+Rahul Ajay Tripathi,RA Tripathi,initial + surname
+Rahul Buddhi,,no match
+Rahul Chahar,RD Chahar,initial + surname
+Rahul Sharma,R Sharma,manual
+Rahul Shukla,R Shukla,initial + surname
+Rahul Tewatia,R Tewatia,initial + surname
+Rahul Tripathi,RA Tripathi,initial + surname
+Raj Angad Bawa,RA Bawa,initial + surname
+Raj Chaudhary,,no match
+Raj Limbani,,no match
+Rajagopal Sathish,R Sathish,initial + surname
+Rajan Kumar,R Vinay Kumar,initial + surname
+Rajat Bhatia,R Bhatia,initial + surname
+Rajat Dey,,no match
+Rajat Patidar,RM Patidar,initial + surname
+Rajvardhan Hangargekar,RS Hangargekar,initial + surname
+Rakshan Readdi,,no match
+Ramandeep Singh,Ramandeep Singh,exact
+Ramesh Kumar,,no match
+Ranganath Vinay Kumar,R Vinay Kumar,initial + surname
+Rashid Khan,Rashid Khan,exact
+Rashid Khan Arman,,no match
+Rasikh Dar,Rasikh Salam,manual
+Rassie Van Der Dussen,HE van der Dussen,manual
+Ravi Bishnoi,Ravi Bishnoi,exact
+Ravi Bopara,RS Bopara,initial + surname
+Ravi Chauhan,,no match
+Ravi Kumar,R Vinay Kumar,initial + surname
+Ravi Rampaul,R Rampaul,initial + surname
+Ravi Teja,,no match
+Ravichandran Ashwin,R Ashwin,initial + surname
+Ravindra Jadeja,RA Jadeja,initial + surname
+Reece Topley,RJW Topley,initial + surname
+Reeza Hendricks,,no match
+Rehan Ahmed,,no match
+Richard Gleeson,RJ Gleeson,initial + surname
+Richard Ngarava,,no match
+Ricky Bhui,RK Bhui,initial + surname
+Ricky Ponting,RT Ponting,initial + surname
+Rilee Rossouw,RR Rossouw,initial + surname
+Riley Meredith,RP Meredith,initial + surname
+Rinku Singh,RK Singh,manual
+Ripal Patel,RV Patel,initial + surname
+Rishabh Pant,RR Pant,initial + surname
+Rishi Dhawan,R Dhawan,initial + surname
+Rithik Easwaran,,no match
+Riyan Parag,R Parag,initial + surname
+Robin Minz,,no match
+Robin Uthappa,RV Uthappa,initial + surname
+Rohan Kunnummal,,no match
+Rohit Rayudu,,no match
+Rohit Sharma,,no match
+Romario Shepherd,R Shepherd,initial + surname
+Ronit More,RG More,initial + surname
+Ross Taylor,LRPL Taylor,manual
+Rovman Powell,R Powell,initial + surname
+Rudra Pratap Singh,,no match
+Ruturaj Gaikwad,RD Gaikwad,initial + surname
+Ryan McLaren,R McLaren,initial + surname
+Ryan Ten Doeschate,RN ten Doeschate,initial + surname
+S Midhun,S Midhun,exact
+Sachin Baby,Sachin Baby,exact
+Sachin Bhosale,,no match
+Sachin Rana,S Rana,initial + surname
+Sachithra Senanayaka,,no match
+Sagar Trivedi,SK Trivedi,initial + surname
+Sairaj Patil,,no match
+Sakib Hussain,,no match
+Salman Nizar,,no match
+Sam Billings,SW Billings,initial + surname
+Sam Curran,SM Curran,initial + surname
+Sameer Rizvi,Sameer Rizvi,exact
+Samuel Badree,S Badree,initial + surname
+Samuel Hain,,no match
+Sandeep Bavanaka,,no match
+Sandeep Lamichhane,S Lamichhane,initial + surname
+Sandeep Sharma,Sandeep Sharma,exact
+Sandeep Warrier,S Sandeep Warrier,initial + surname
+Sanjay Pahal,,no match
+Sanjay Yadav,,no match
+Sanju Samson,SV Samson,initial + surname
+Sanvir Singh,Sanvir Singh,exact
+Sarabjit Ladda,S Ladda,initial + surname
+Saransh Jain,,no match
+Sarfaraz Khan,SN Khan,initial + surname
+Sarfaraz Naushad Khan,SN Khan,initial + surname
+Saumy Pandey,,no match
+Saurabh Dubey,,no match
+Saurabh Kumar,,no match
+Saurabh Tiwary,SS Tiwary,initial + surname
+Saurav Chuahan,,no match
+Sayan Ghosh,,no match
+Sayan Sekhar Mandal,,no match
+Scott Boland,SM Boland,initial + surname
+Sean Abbott,SA Abbott,initial + surname
+Shadab Jakati,SB Jakati,initial + surname
+Shahbaz Ahamad,,no match
+Shahbaz Ahmed,Shahbaz Ahmed,exact
+Shahbaz Nadeem,S Nadeem,initial + surname
+Shahrukh Khan,M Shahrukh Khan,manual
+Shai Hope,SD Hope,initial + surname
+Shaik Rasheed,,no match
+Shakib Al Hasan,Shakib Al Hasan,exact
+Shakir Gandhi,,no match
+Shamar Joseph,S Joseph,initial + surname
+Shams Mulani,SZ Mulani,initial + surname
+Shane Watson,SR Watson,initial + surname
+Sharad Lumba,,no match
+Shardul Thakur,SN Thakur,initial + surname
+Shashank Singh,Shashank Singh,exact
+Shaun Marsh,SE Marsh,initial + surname
+Sheldon Cottrell,SS Cottrell,initial + surname
+Sheldon Jackson,SP Jackson,initial + surname
+Shelley Shaurya,,no match
+Sherfane Rutherford,SE Rutherford,initial + surname
+Shikhar Dhawan,S Dhawan,initial + surname
+Shimron Hetmyer,SO Hetmyer,initial + surname
+Shishir Bhavane,,no match
+Shiva Singh,,no match
+Shivalik Sharma,,no match
+Shivam Dube,S Dube,initial + surname
+Shivam Mavi,Shivam Mavi,exact
+Shivam Sharma,Shivam Sharma,exact
+Shivam Singh,Shivam Singh,exact
+Shivil Kaushik,S Kaushik,initial + surname
+Shreevats Goswami,SP Goswami,initial + surname
+Shreyas Gopal,S Gopal,initial + surname
+Shreyas Gurav,,no match
+Shreyas Iyer,SS Iyer,initial + surname
+Shrikant Mundhe,SS Mundhe,initial + surname
+Shubam Agrawal,,no match
+Shubham Agrawal,,no match
+Shubham Dubey,SB Dubey,initial + surname
+Shubham Garhwal,,no match
+Shubham Kapse,,no match
+Shubham Ranjane,,no match
+Shubham Singh Pundir,,no match
+Shubhang Hegde,,no match
+Shubman Gill,Shubman Gill,exact
+Siddarth Kaul,S Kaul,initial + surname
+Siddharth Kaul,S Kaul,initial + surname
+Siddhesh Dinesh Lad,SD Lad,initial + surname
+Sikandar Raza,Sikandar Raza,exact
+Simarjeet Singh,Simarjeet Singh,exact
+Spencer Johnson,SH Johnson,initial + surname
+Srikkanth Anirudha,S Anirudha,initial + surname
+Steve Smith,SPD Smith,initial + surname
+Steven Smith,SPD Smith,initial + surname
+Stuart Binny,STR Binny,initial + surname
+Subhranshu Senapati,,no match
+Subramaniam Badrinath,S Badrinath,initial + surname
+Sudeep Tyagi,S Tyagi,initial + surname
+Sudip Gharami,,no match
+Sumeet Verma,,no match
+Sumit Ghadigaonkar,,no match
+Sumit Kumar,Sumit Kumar,exact
+Sumit Narwal,S Narwal,initial + surname
+Sunil Narine,SP Narine,initial + surname
+Suryakumar Yadav,SA Yadav,initial + surname
+Suryansh Shedge,,no match
+Sushant Marathe,,no match
+Sushant Mishra,,no match
+Suyash Prabhudesai,SS Prabhudessai,manual
+Suyash Prabhudessai,SS Prabhudessai,initial + surname
+Suyash Sharma,Suyash Sharma,exact
+Swapnil Singh,Swapnil Singh,exact
+Swastik Chhikara,,no match
+Syed Khaleel Ahmed,,no match
+Syed Mehdi Hasan,,no match
+T Natarajan,T Natarajan,exact
+T. Natarajan,T Natarajan,exact
+Tabraiz Shamsi,T Shamsi,initial + surname
+Tajinder Dhillon,,no match
+Tanay Thyagarajann,,no match
+Tanmay Agarwal,,no match
+Tanmay Mishra,,no match
+Tanush Kotian,Tanush Kotian,exact
+Taskin Ahmed,,no match
+Tejas Baroka,Tejas Baroka,exact
+Tejas Singh Baroka,Tejas Baroka,initial + surname
+Thisara Perera,NLTC Perera,manual
+Tilak Varma,Tilak Varma,exact
+Tim David,TH David,initial + surname
+Tim Seifert,TL Seifert,initial + surname
+Tim Southee,TG Southee,initial + surname
+Tirumalasetti Suman,TL Suman,initial + surname
+Tom Banton,T Banton,initial + surname
+Tom Curran,TK Curran,initial + surname
+Tom Kohler-Cadmore,T Kohler-Cadmore,initial + surname
+Travis Head,TM Head,initial + surname
+Trent Boult,TA Boult,initial + surname
+Tristan Stubbs,T Stubbs,initial + surname
+Tushar Deshpande,TU Deshpande,initial + surname
+Tymal Mills,TS Mills,initial + surname
+Umang Sharma,,no match
+Umesh Yadav,UT Yadav,initial + surname
+Umran Malik,Umran Malik,exact
+Unmukt Chand,UBT Chand,initial + surname
+Upendra Singh Yadav,UT Yadav,initial + surname
+Urvil Patel,,no match
+Utkarsh Singh,,no match
+Vaibhav Arora,VG Arora,initial + surname
+Vaibhav Rawal,,no match
+Vaisakh Chandran,,no match
+Varun Aaron,VR Aaron,initial + surname
+Varun Chakaravarthy,CV Varun,manual
+Veer Pratap Singh,,no match
+Venkatesh Iyer,VR Iyer,initial + surname
+Venkatesh Muralidhara,,no match
+Venugopal Rao,,no match
+Vicky Ostwal,,no match
+Vidwath Kaverappa,V Kaverappa,initial + surname
+Vijay Shankar,V Shankar,initial + surname
+Vijay Zol,VH Zol,initial + surname
+Vikas Tokas,,no match
+Vikramjeet Malik,VS Malik,initial + surname
+Vineet Dhankhar,,no match
+Virat Kohli,V Kohli,initial + surname
+Virat Singh,Virat Singh,exact
+Virender Sehwag,V Sehwag,initial + surname
+Vishal Godara,,no match
+Vishnu Solanki,,no match
+Vishnu Vinod,Vishnu Vinod,exact
+Vishu Kashyap,,no match
+Vishwanath Pratap Singh,,no match
+Vivrant Sharma,Vivrant Sharma,exact
+Vyshak Vijaykumar,,no match
+Wanindu Hasaranga,PWH de Silva,manual
+Waseem Bashir,,no match
+Washington Sundar,Washington Sundar,exact
+Wayne Parnell,WD Parnell,initial + surname
+Wesley Agar,,no match
+Wiaan Mulder,,no match
+Will Jacks,WG Jacks,initial + surname
+William O'Rourke,,no match
+William Salzmann,,no match
+Wriddhiman Saha,WP Saha,initial + surname
+Writtick Chatterjee,,no match
+Yash Dayal,Yash Dayal,exact
+Yash Dhull,YV Dhull,initial + surname
+Yash Thakur,Yash Thakur,exact
+Yashasvi Jaiswal,YBK Jaiswal,initial + surname
+Yogesh Gowalkar,,no match
+Yogesh Takawale,YV Takawale,initial + surname
+Yudhvir Charak,,no match
+Yudhvir Singh,Yudhvir Singh,exact
+Yusuf Pathan,YK Pathan,initial + surname
+Yuvraj Chudasama,,no match
+Yuvraj Singh,Yuvraj Singh,exact
+Yuzvendra Chahal,YS Chahal,initial + surname
+Yuzvendra Singh Chahal,YS Chahal,initial + surname
+Zaheer Khan,Z Khan,initial + surname
+Zahir Khan Pakteen,,no match
